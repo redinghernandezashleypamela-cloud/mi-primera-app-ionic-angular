@@ -68,6 +68,7 @@ Abre http://localhost:3000.
 ## 6. Subir el proyecto a GitHub
 
 Crea un repositorio vacío en GitHub. Luego, desde esta carpeta:
+eso es asi
 
 ```bash
 git init
